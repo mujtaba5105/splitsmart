@@ -126,7 +126,7 @@ Any host that runs Docker works (Render, Railway, Fly.io, a VPS). You need a Pos
 ## Known limitations
 
 - Invites are links only; there is no email delivery
-- Receipts use local disk storage and are served from guessable-resistant but public URLs
+- Receipts use local disk storage and are served from unguessable but public URLs
 - Everyone in a group shares one currency (set by `NEXT_PUBLIC_CURRENCY`)
 - Rate limiting on auth routes uses an in-memory store, so it is per-instance
 
